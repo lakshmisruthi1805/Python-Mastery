@@ -1,0 +1,7 @@
+banner = input("Banner: ").strip()
+print(banner.title())
+print(banner.upper())
+a_count = banner.lower().count("a")
+print(f"Count of a: {a_count}")
+web_friendly = banner.lower().replace(" ", "-")
+print(web_friendly)
