@@ -5,4 +5,4 @@ for seat in range(1, last_seat + 1):
        break
     if seat % 3 == 0:
        continue
-print (seat)
+    print (seat)
