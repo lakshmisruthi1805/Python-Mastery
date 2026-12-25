@@ -34,10 +34,18 @@ while True:
 
         case 3:
             print("Displaying available books: ")
+
         case 4:
             print("Displaying borrowed books: ")
         case 5:
             print("Displaying a single book: ")
+            book_id = int(input("Enter the book id:"))
+            if book_id in ids:
+                index = ids.index(book_id)
+                print("-"*30)
+                print(f"ID: {book_id}")
+                print(f"Book name: {books[index]}")
+                print(f"Availability: {availability[index]}")
         case 6:
             print("Borrowing a book: ")
         case 7:
