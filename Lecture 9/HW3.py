@@ -1,6 +1,6 @@
 names = input("Enter the names: ").split(",")
 scores = input("Enter the scores: ").split(",")
-target = input("Enter a name from the list: ").split()
+target = input("Enter a name from the list: ").strip()
 names = [name.strip() for name in names]
 scores = [score.strip() for score in scores]
 if target in names:
