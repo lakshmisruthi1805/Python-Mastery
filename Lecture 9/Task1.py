@@ -8,10 +8,10 @@ MENU = """ Options:
 6. Borrow a book
 7. Return a book
 8. Exit"""
-books = []
-ids = []
-availability = []
-next_id = 1
+books = ["Harry Potter and the philosopher's stone","Harry Potter and The Chamber of Secrets",]
+ids = [1,2]
+availability = [True,False]
+next_id = 3
 while True:
     print(MENU)
     choice = int(input("Enter your choice: "))
@@ -46,10 +46,29 @@ while True:
                 print(f"ID: {book_id}")
                 print(f"Book name: {books[index]}")
                 print(f"Availability: {availability[index]}")
+            else:
+                print("Book not found...")
         case 6:
             print("Borrowing a book: ")
+            book_id = int(input("Enter the book id: "))
+            if book_id in ids:
+                index = ids.index(book_id)
+                if availability[index]:
+                    availability[index] = False 
+                    print(f"Book with ID:{book_id} is borrowed")
+                else:
+                    print(f"Book with ID:{book_id} is not available.")
+            else:
+                print("Book is not found...")
         case 7:
             print("Returning a book: ")
+            book_id = int(input("Enter the book id: "))
+            if book_id in ids:
+                index = ids.index(book_id)
+                availability[index] = True
+                print(f"Book with ID: {book_id} is returned..")
+            else:
+                print("Book not found..")
         case 8:
             print("Exiting")
             break
