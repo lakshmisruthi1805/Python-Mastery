@@ -34,9 +34,17 @@ while True:
 
         case 3:
             print("Displaying available books: ")
+            for book_id,book_name,avail in zip(ids,books,availability):
+                if avail == True:
+                    print(f"ID: {book_id}")
+                    print(f"Book name: {book_name}")
 
         case 4:
             print("Displaying borrowed books: ")
+            for book_id,book_name,avail in zip(ids,books,availability):
+                if avail == False:
+                    print(f"ID: {book_id}")
+                    print(f"Book name: {book_name}")
         case 5:
             print("Displaying a single book: ")
             book_id = int(input("Enter the book id:"))
